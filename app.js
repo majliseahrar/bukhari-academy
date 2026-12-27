@@ -1092,7 +1092,7 @@
     const specs = [];
     if (dispPub) specs.push(`<div><span class="spec-label">${escapeHtml(t("specPublisher"))}</span><span class="spec-val">${escapeHtml(dispPub)}</span></div>`);
     if (dispPerson) specs.push(`<div><span class="spec-label">${escapeHtml(t("specPersonality"))}</span><span class="spec-val">${escapeHtml(dispPerson)}</span></div>`);
-    if (book.pages) specs.push(`<div><span class="spec-label">${escapeHtml(t("specPages"))}</span><span class="spec-val">${escapeHtml(book.pages)}</span></div>`);
+    if (bookText(book, "pages")) specs.push(`<div><span class="spec-label">${escapeHtml(t("specPages"))}</span><span class="spec-val">${escapeHtml(bookText(book, "pages"))}</span></div>`);
     if (book.binding) specs.push(`<div><span class="spec-label">${escapeHtml(t("specBinding"))}</span><span class="spec-val">${escapeHtml(book.binding)}</span></div>`);
 
     bookModalBody.innerHTML = `

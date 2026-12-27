@@ -74,5 +74,33 @@ const BOOKS_DATA = [
       "”حیات امیر شریعت (سید عطاء اللہ شاہ بخاری)“ جانباز مرزا کی مرتب کردہ ایک جامع سوانح عمری ہے جو تحریک تحفظ ختم نبوت کے اہم ترین رہنما، امیر شریعت سید عطاء اللہ شاہ بخاری رحمہ اللہ کی زندگی کے مختلف پہلوؤں کو عام فہم اور دلچسپ انداز میں بیان کرتی ہے۔ بخاری صاحب کی زندگی کی داستان، ان کی قربانیوں اور لازوال جدوجہد کا بیان اس کتاب میں شامل ہے، جو ہر مسلمان کے لیے ایک قیمتی اثاثہ ہے۔",
     descriptionEn:
       "Hayat-e-Ameer-e-Shariat (Syed Ataullah Shah Bukhari) is a comprehensive biography compiled by Janbaz Mirza that presents the various facets of the life of Ameer-e-Shariat Syed Ataullah Shah Bukhari (R.A), one of the foremost leaders of the Tehreek-e-Tahaffuz-e-Khatm-e-Nubuwwat, in an accessible and engaging style. It chronicles his life story, sacrifices, and enduring struggle — a treasured asset for every Muslim."
+  },
+  {
+    id: "sayyidi-wa-abi",
+    title: "سیدی و ابی (اضافہ شدہ ایڈیشن)",
+    titleEn: "Sayyidi wa Abi (Expanded Edition)",
+    subtitle: "امیر شریعت سید عطاء اللہ شاہ بخاری رحمتہ اللہ علیہ — سوانح و افکار اور جیل سے لکھے گئے بیٹی کے نام خطوط",
+    subtitleEn: "Biography & Thoughts of Ameer-e-Shariat Syed Ataullah Shah Bukhari (R.A) and Letters Written from Prison to His Daughter",
+    author: "بنت امیر شریعت سیدہ اُمِّ کفیل بخاری رحمۃ اللہ علیہا",
+    authorEn: "Syeda Umm-e-Kafeel Bukhari (R.A) — Daughter of Ameer-e-Shariat",
+    personality: "سید عطاء اللہ شاہ بخاری رحمتہ اللہ علیہ",
+    personalityEn: "Syed Ataullah Shah Bukhari (R.A)",
+    category: "seerah",
+    price: 600,
+    oldPrice: null,
+    publisher: "",
+    publisherEn: "",
+    pages: "336 صفحات",
+    pagesEn: "336 Pages",
+    binding: "",
+    badge: "",
+    badgeEn: "",
+    coverTheme: "navy",
+    coverImage: "assets/sayyidi-wa-abi.jpg",
+    inStock: true,
+    description:
+      "”سیدی و ابی (سید عطاء اللہ شاہ بخاری)“ حضرت سید عطاء اللہ شاہ بخاری رحمہ اللہ کی زندگی اور ان کے بے مثال افکار پر مبنی ایک تاریخی اور یادگار کتاب ہے۔ اس کتاب میں ان کی بیٹی نے وہ خطوط بھی شامل کیے ہیں جو بخاری صاحب نے جیل سے بھیجے، جو ان کی اسلامی جدوجہد اور عظیم قربانیوں کو عیاں کرتے ہیں۔ جدید ایڈیشن کے ساتھ، یہ کتاب ختم نبوت کی تحریک اور اسلامی تاریخ کے دلچسپ اور نصیحت آموز پہلوؤں پر مشتمل ہے۔",
+    descriptionEn:
+      "Sayyidi wa Abi (Syed Ataullah Shah Bukhari) is a historic and memorable book based on the life and remarkable thoughts of Hazrat Syed Ataullah Shah Bukhari (R.A). In this book, his daughter has also included the letters he sent from prison, illuminating his Islamic struggle and great sacrifices. With its expanded edition, the book covers engaging and inspiring facets of the Khatm-e-Nubuwwat movement and Islamic history."
   }
 ];
